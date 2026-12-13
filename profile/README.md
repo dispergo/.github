@@ -15,9 +15,8 @@ approach.
 - **Ingest:** accept SRT/MPEG-TS publishers, start managed SRT pulls, or fetch a
   stream from an upstream Dispergo node on LL-HLS or WHEP viewer demand.
 - **Deliver live:** serve HLS and LL-HLS, offer WebRTC playback through WHEP, or
-  publish and relay Media over QUIC (MoQT) over native QUIC and WebTransport for
-  supported client profiles. The default MoQT profile offers IETF transport
-  drafts 21 and 20; selecting the `moqt-22` profile also enables draft 22.
+  publish and relay Media over QUIC (MoQT) over native QUIC and WebTransport.
+  MoQT requires draft-22-compatible clients and peers.
 - **Repair and normalize:** use optional, bounded CPU or GPU workers for
   compatibility repair or a configured H.264 target. Automatic mode preserves
   passthrough for matching inputs.
@@ -35,9 +34,13 @@ failures do not stop an otherwise healthy live stream.
 
 ## Status
 
-Dispergo is **private alpha** software. Interfaces may still change. The server
-is proprietary and its source repository is private. Software images, including
-the preview, are not publicly distributed yet.
+The Dispergo Server image is available as a **public alpha** for Linux amd64
+and arm64. Interfaces may still change. The Server is proprietary, and its
+source repository remains private.
+
+```sh
+docker pull ghcr.io/dispergo/server:latest
+```
 
 To discuss a test partnership, email [contact@dispergo.dev](mailto:contact@dispergo.dev)
 with a short description of your use case. See [licensing](https://dispergo.net/licensing/)
