@@ -7,8 +7,12 @@ Explicit input, output, and runtime modules let one Go binary run as a standalon
 node, an origin, or an edge. Start with one node and add cascade links when the
 media path needs more levels.
 
-**[dispergo.net](https://dispergo.net/)** has the product overview and deployment
-approach.
+See **[dispergo.net](https://dispergo.net/)** for an overview and deployment
+examples. The **[blog](https://dispergo.net/blog/)** covers new releases and
+the decisions behind them.
+
+With **[Dispergo Map](https://map.dispergo.net/)** you can draw a streaming
+setup in your browser and download a draft configuration for each tier.
 
 ## What it does
 
@@ -42,11 +46,18 @@ source repository remains private.
 docker pull ghcr.io/dispergo/server:latest
 ```
 
-To discuss a test partnership, email [contact@dispergo.dev](mailto:contact@dispergo.dev)
-with a short description of your use case. See [licensing](https://dispergo.net/licensing/)
-for preview limits and offline full-license features.
+Follow the **[Quickstart](https://dispergo.net/start)** to send a test stream
+over SRT and play it back over HLS or LL-HLS.
+
+Without a license file, the free preview allows one stream at a time per server
+process. Graceful shutdown begins one hour after startup, even if the server
+has been idle. WebRTC and Media over QUIC require an
+[offline full license](https://dispergo.net/licensing/).
 
 ## Talk to us
+
+To discuss a test partnership, email [contact@dispergo.dev](mailto:contact@dispergo.dev)
+with a short description of your use case.
 
 - **[Discussions](https://github.com/orgs/dispergo/discussions):** questions,
   integration help, and ideas.
@@ -54,5 +65,9 @@ for preview limits and offline full-license features.
   interoperability problems, deployment trouble, documentation gaps, and feature
   requests.
 
-When reporting a problem, include the version you are running, your configuration
-and relevant logs with secrets removed, what you expected, and what happened.
+Please [report suspected vulnerabilities privately](https://dispergo.net/support/#security).
+Keep the details out of public issues and discussions.
+
+For bug reports, include the version you are running, what you expected and
+what happened. Remove secrets from configuration snippets and logs before
+sharing them.
