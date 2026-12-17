@@ -20,7 +20,7 @@ setup in your browser and download a draft configuration for each tier.
   stream from an upstream Dispergo node on LL-HLS or WHEP viewer demand.
 - **Deliver live:** serve HLS and LL-HLS, offer WebRTC playback through WHEP, or
   publish and relay Media over QUIC (MoQT) over native QUIC and WebTransport.
-  MoQT requires draft-22-compatible clients and peers.
+  MoQT requires draft-23-compatible clients and peers.
 - **Repair and normalize:** use optional, bounded CPU or GPU workers for
   compatibility repair or a configured H.264 target. Automatic mode preserves
   passthrough for matching inputs.
